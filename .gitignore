@@ -1,0 +1,11 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.bak
+run_output.txt
+dataset/*.jpg
+dataset/*.png
+trainer/*.yml
+attendance/*.csv
+student_data.csv
